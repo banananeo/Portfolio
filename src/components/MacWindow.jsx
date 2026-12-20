@@ -105,22 +105,36 @@ export function MacWindow({
       >
         {isActive && <div className="mac-win__stripes" aria-hidden="true" />}
 
-        {isActive && (
-          <button
-            type="button"
-            className="mac-win__close"
-            onClick={(e) => {
-              e.stopPropagation();
-              onClose();
-            }}
-            aria-label={`Close ${title}`}
-            title="Close"
-          />
-        )}
+        <button
+          type="button"
+          className="mac-win__close"
+          onClick={(e) => {
+            e.stopPropagation();
+            onClose();
+          }}
+          aria-label={`Close ${title}`}
+          title="Close"
+        >
+          <svg width="7" height="7" viewBox="0 0 7 7" shapeRendering="crispEdges" aria-hidden="true">
+            <rect x="0" y="0" width="1" height="1" fill="currentColor" />
+            <rect x="1" y="1" width="1" height="1" fill="currentColor" />
+            <rect x="2" y="2" width="1" height="1" fill="currentColor" />
+            <rect x="3" y="3" width="1" height="1" fill="currentColor" />
+            <rect x="4" y="4" width="1" height="1" fill="currentColor" />
+            <rect x="5" y="5" width="1" height="1" fill="currentColor" />
+            <rect x="6" y="6" width="1" height="1" fill="currentColor" />
+            <rect x="6" y="0" width="1" height="1" fill="currentColor" />
+            <rect x="5" y="1" width="1" height="1" fill="currentColor" />
+            <rect x="4" y="2" width="1" height="1" fill="currentColor" />
+            <rect x="2" y="4" width="1" height="1" fill="currentColor" />
+            <rect x="1" y="5" width="1" height="1" fill="currentColor" />
+            <rect x="0" y="6" width="1" height="1" fill="currentColor" />
+          </svg>
+        </button>
 
         <span className="mac-win__title">{title}</span>
 
-        {isActive && allowZoom && (
+        {allowZoom && (
           <button
             type="button"
             className="mac-win__zoom"

@@ -14,6 +14,8 @@ export const PROJECTS = [
     shortHost: 'Live Scores and IPL Auction Website',
     githubUrl: 'https://github.com/banananeo/flash',
     subtitle: 'Live scores & IPL auction',
+    // Remove once flash1.cc.cd updates CSP frame-ancestors & removes X-Frame-Options: DENY
+    embedBlocked: true,
   },
   {
     id: 'ledger',
